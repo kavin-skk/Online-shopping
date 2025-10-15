@@ -1,0 +1,151 @@
+/* Basic reset & global */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #f6f8fb;
+  color: #222;
+  line-height: 1.5;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header */
+header {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header h1 {
+  color: #1976d2;
+  font-size: 1.4rem;
+  flex: 1;
+}
+.hidden {
+  display: none !important;
+}
+button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+button:hover {
+  background: #145ca1;
+}
+
+/* Section containers */
+section {
+  margin: 24px auto;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: #1976d2;
+}
+
+/* Admin section */
+#admin-section input,
+#admin-section textarea {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+#admin-section input:focus,
+#admin-section textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 2px #1976d2;
+}
+#btn-add {
+  background: #43a047;
+}
+#btn-add:hover {
+  background: #2e7d32;
+}
+#admin-msg {
+  margin-top: 10px;
+  color: #333;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+.product-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.product-card img {
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.product-card h4 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+.product-card p {
+  font-size: 0.9rem;
+  color: #555;
+  flex: 1;
+}
+.product-card strong {
+  font-size: 1rem;
+  color: #1976d2;
+  margin-top: 8px;
+  display: block;
+}
+.product-card button {
+  margin-top: 10px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+}
+.product-card button:hover {
+  background: #145ca1;
+}
+
+.product-card button {
+  margin-top: 5px;
+  width: 100%;
+}
+#cart-list .product-card {
+  border: 1px solid #ff9800;
+}
+
